@@ -4,7 +4,8 @@
 
 **Analytics engineering** · Paris · **[See my portfolio](https://ricksan37.github.io/en/)**
 
-I spent eight years on the business side: managing retail stores, then selling
+I started out in teaching, as an Italian language assistant in two French high schools.
+Then I spent eight years on the business side: managing retail stores, then selling 
 payment solutions to Italian SMBs. Today I work on revenue data at PlayPlay
 (SaaS, video), from Salesforce to dbt models on BigQuery.
 Same job, minus the small talk, plus SQL.
