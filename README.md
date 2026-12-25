@@ -1,39 +1,47 @@
 # Riccardo Santini
 
-**Analytics Engineering** · Paris
+<a href="https://ricksan37.github.io/en/"><img src="banner.png" alt="dbt lineage of three public projects, from sources on the left to final tables on the right, one color per project" width="100%"></a>
+
+**Analytics engineering** · Paris · **[See my portfolio](https://ricksan37.github.io/en/)**
 
 I spent eight years on the business side: managing retail stores, then selling
 payment solutions to Italian SMBs. Today I work on revenue data at PlayPlay
 (SaaS, video), from Salesforce to dbt models on BigQuery.
 Same job, minus the small talk, plus SQL.
 
-## Featured projects
+## Projects
 
-**[france_data_market](https://github.com/ricksan37/france_data_market)**: a dbt +
-DuckDB pipeline on French data job listings (France Travail + SIRENE, local-LLM
-skill extraction, CI on GitHub Actions). Finished, and still running every week.
-Every modeling decision is backed by a measurement on real data, not a guess.
+**[France Data Market](https://github.com/ricksan37/france_data_market)**: a dbt and
+DuckDB pipeline that collects French data job listings every Monday, tests them and
+publishes a [live report](https://ricksan37.github.io/france_data_market/).
+Of the 816 offers live on 5 October 2026, 78.7% had left France Travail four weeks later.
+The bug that taught me the most: every page of results held the same 150 offers, and
+nothing failed.
 
-**[Live report](https://ricksan37.github.io/france_data_market/)**
+**[Startup Atlas](https://github.com/ricksan37/startup_atlas)**: French start-ups and
+their investors, on a [map](https://ricksan37.github.io/startup_atlas/) (in French).
+The source lists 4,724 investor names. Once the spellings were merged, 4,183 were left.
 
-Three things it shows:
-- Offers leave fast: 78.7% of the 816 offers live on 5 October had left France
-  Travail four weeks later
-- Only 26% of listings disclose a salary, 8% when the employer is masked
-- SQL is named in 47% of qualified listings, dbt in 11%, and no cloud dominates
+**[Dashboard or agent](https://github.com/ricksan37/dashboard-or-agent)**: the same three
+dashboards built in dbt Charts, Tableau Public and Nao, on 2.2 billion rail validations.
+I put ten open questions to the agent and recomputed its answers: eight were confirmed,
+two need a second look.
 
-**[dashboard-or-agent](https://github.com/ricksan37/dashboard-or-agent)**: can a
-dashboard defined as code and a natural-language agent replace a classic BI
-dashboard? One dbt project on 2.2 billion open rail validations (Île-de-France
-Mobilités), the same three dashboards built in dbt Charts, Tableau Public and
-Nao, and every figure checked against control values written down before
-looking at any screen. The README says what held up and what did not.
+**[Data watch](https://github.com/ricksan37/veille_data)**: a
+[page](https://ricksan37.github.io/veille_data/) of data articles from six sources,
+updated every Monday (in French). I tested AI sorting and dropped it: I choose the
+sources instead.
+
+The three dbt projects hold 244 data tests, counted on 25 December 2026. The banner is
+their real lineage, one color per project.
 
 ## Stack
 
-dbt · SQL · BigQuery · DuckDB · Python · Salesforce · n8n · Tableau
+dbt · SQL · BigQuery · Snowflake · DuckDB · Python · Salesforce · n8n · Tableau
 
+I work with AI, mostly to write code. I review its work, measure the results and make
+the decisions.
 
-Trilingual FR 🇫🇷 / IT 🇮🇹 / EN 🇬🇧
+Italian and French, professional English.
 
-[Substack](https://37ricksan.substack.com) · [LinkedIn](https://www.linkedin.com/in/santiniriccardo/)
+[LinkedIn](https://www.linkedin.com/in/santiniriccardo/) · [Substack](https://37ricksan.substack.com)
