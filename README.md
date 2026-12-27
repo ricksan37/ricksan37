@@ -23,22 +23,32 @@ nothing failed.
 their investors, on a [map](https://ricksan37.github.io/startup_atlas/) (in French).
 The source lists 4,724 investor names. Once the spellings were merged, 4,183 were left.
 
+**[Semantic layer](https://ricksan37.github.io/en/projets/couche-semantique.html)**: I wrote
+definitions such as "data job" once, in dbt, then asked two AI models the same questions
+with and without them. On job ads, the answers that match my definitions went from 8 to
+29 out of 30.
+
 **[Dashboard or agent](https://github.com/ricksan37/dashboard-or-agent)**: the same three
 dashboards built in dbt Charts, Tableau Public and Nao, on 2.2 billion rail validations.
 I put ten open questions to the agent and recomputed its answers: eight were confirmed,
 two need a second look.
+
+**[job_radar](https://github.com/ricksan37/job_radar)**: the data jobs from France Travail
+and from job alert emails, in one list rebuilt every morning.
+Of the 267 employers named on 27 December 2026, only 8 appeared in both sources.
+[Try it](https://ricksan37.github.io/job_radar/demo.html) with made-up offers (in French).
 
 **[Data watch](https://github.com/ricksan37/veille_data)**: a
 [page](https://ricksan37.github.io/veille_data/) of data articles from six sources,
 updated every Monday (in French). I tested AI sorting and dropped it: I choose the
 sources instead.
 
-The three dbt projects hold 244 data tests, counted on 25 December 2026. The banner is
-their real lineage, one color per project.
+The four dbt projects hold 289 data tests, counted on 27 December 2026. The banner is
+the real lineage of three of them, one color per project.
 
 ## Stack
 
-dbt · SQL · BigQuery · Snowflake · DuckDB · Python · Salesforce · n8n · Tableau
+dbt · MetricFlow · SQL · BigQuery · Snowflake · DuckDB · Python · GitHub Actions · Salesforce · n8n · Tableau
 
 I work with AI, mostly to write code. I review its work, measure the results and make
 the decisions.
