@@ -43,7 +43,7 @@ Of the 267 employers named on 27 December 2026, only 8 appeared in both sources.
 updated every Monday (in French). I tested AI sorting and dropped it: I choose the
 sources instead.
 
-The four dbt projects hold 289 data tests, counted on 27 December 2026. The banner is
+The four dbt projects hold 294 data tests, counted on 27 December 2026. The banner is
 the real lineage of three of them, one color per project.
 
 ## Stack
